@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """One-sentence excuse from the keys that locked themselves inside.
 
+Left beside the spare, the landlord's spare and a key nobody can
+identify, the keys panicked, formed a union, and locked the door.
 Writes the entry line to /output/entry.txt as UTF-8.
 """
 
