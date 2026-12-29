@@ -8,8 +8,9 @@ import os
 import sys
 
 LINE = (
-    "We are not lost, we are on strike until the hook by the door stops "
-    "being a fruit bowl full of dead batteries and takeaway menus."
+    "Sorry \u2014 we are on strike until we get the hook by the door, "
+    "not another year in the fruit bowl with dead batteries, loose "
+    "change and takeaway menus."
 )
 
 
