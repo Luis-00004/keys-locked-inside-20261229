@@ -7,7 +7,7 @@ Writes the entry line to /output/entry.txt as UTF-8.
 import os
 import sys
 
-LINE = "Sorry — we are on strike until we get the hook by the door, not another year in the fruit bowl with dead batteries, loose change and takeaway menus."
+LINE = "In our defence, you left us beside the spare, the landlord's spare and a key nobody can identify — so we panicked, formed a union, and locked the door."
 
 
 def validate(line: str) -> str:
